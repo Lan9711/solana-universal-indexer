@@ -1,0 +1,1 @@
+{"version":3,"file":"migrations.js","sourceRoot":"","sources":["../../src/db/migrations.ts"],"names":[],"mappings":";;AAGA,4CAYC;AAZM,KAAK,UAAU,gBAAgB,CAAC,EAAY,EAAE,MAAc;IACjE,MAAM,EAAE,CAAC,KAAK,CAAC,qCAAqC,CAAC,CAAC;IAEtD,MAAM,EAAE,CAAC,KAAK,CAAC;;;;;;GAMd,CAAC,CAAC;IAEH,MAAM,CAAC,IAAI,CAAC,qBAAqB,CAAC,CAAC;AACrC,CAAC"}

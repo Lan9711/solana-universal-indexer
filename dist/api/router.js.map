@@ -1,0 +1,1 @@
+{"version":3,"file":"router.js","sourceRoot":"","sources":["../../src/api/router.ts"],"names":[],"mappings":";;AAIA,0CAMC;AAVD,qCAAiC;AACjC,4CAAqD;AAGrD,SAAgB,eAAe,CAAC,GAAe;IAC7C,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;IAExB,MAAM,CAAC,GAAG,CAAC,SAAS,EAAE,IAAA,2BAAkB,EAAC,GAAG,CAAC,CAAC,CAAC;IAE/C,OAAO,MAAM,CAAC;AAChB,CAAC"}
